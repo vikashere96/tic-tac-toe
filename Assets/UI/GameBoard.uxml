@@ -1,0 +1,62 @@
+<engine:UXML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:engine="UnityEngine.UIElements" noNamespaceSchemaLocation="../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <Style src="project://database/Assets/UI/GameBoard.uss?fileID=7433441132597879392&amp;guid=658478db7a6e8d34abf7ea4bc893c68a&amp;type=3#GameBoard" />
+    <engine:VisualElement name="game-container" class="game-container" style="align-content: auto; align-items: center;">
+        <engine:VisualElement name="back-button-container" class="back-button-container" />
+        <engine:VisualElement name="grid-container" class="grid-container" style="justify-content: flex-start; align-items: stretch; position: relative; top: 1083px; height: 229px; width: 227px; left: 2px; padding-top: 30px; right: 429px; scale: 4 4 4;">
+            <engine:VisualElement name="grid" style="flex-direction: row; flex-wrap: wrap; justify-content: space-between; position: absolute; height: 183px; width: 199px; top: 24px; left: 13px;">
+                <engine:Button name="cell-0" class="grid-cell" style="width: 30%; height: 30%; margin: 1.5%;">
+                    <engine:Label name="cell-0-text" class="cell-text" style="height: 35px; width: 35px; position: relative; top: -6px; left: -5px; font-size: 45px; -unity-text-align: middle-center; white-space: nowrap;" />
+                </engine:Button>
+                <engine:Button name="cell-1" class="grid-cell" style="width: 30%; height: 30%; margin: 1.5%;">
+                    <engine:Label name="cell-1-text" class="cell-text" style="height: 35px; width: 35px; position: relative; top: -6px; left: -5px; font-size: 45px;" />
+                </engine:Button>
+                <engine:Button name="cell-2" class="grid-cell" style="width: 30%; height: 30%; margin: 1.5%;">
+                    <engine:Label name="cell-2-text" class="cell-text" style="height: 35px; width: 35px; font-size: 45px; position: relative; top: -6px; left: -5px;" />
+                </engine:Button>
+                <engine:Button name="cell-3" class="grid-cell" style="width: 30%; height: 30%; margin: 1.5%;">
+                    <engine:Label name="cell-3-text" class="cell-text" style="font-size: 45px; position: relative; height: 35px; width: 35px; top: -5px; left: -5px;" />
+                </engine:Button>
+                <engine:Button name="cell-4" class="grid-cell" style="width: 30%; height: 30%; margin: 1.5%;">
+                    <engine:Label name="cell-4-text" class="cell-text" style="font-size: 45px; height: 35px; width: 35px; position: relative; top: -5px; left: -5px;" />
+                </engine:Button>
+                <engine:Button name="cell-5" class="grid-cell" style="width: 30%; height: 30%; margin: 1.5%;">
+                    <engine:Label name="cell-5-text" class="cell-text" style="font-size: 45px; height: 35px; width: 35px; position: relative; top: -5px; left: -5px;" />
+                </engine:Button>
+                <engine:Button name="cell-6" class="grid-cell" style="width: 30%; height: 30%; margin: 1.5%;">
+                    <engine:Label name="cell-6-text" class="cell-text" style="width: 35px; height: 35px; font-size: 45px; position: relative; top: -5px; left: -5px;" />
+                </engine:Button>
+                <engine:Button name="cell-7" class="grid-cell" style="width: 30%; height: 30%; margin: 1.5%;">
+                    <engine:Label name="cell-7-text" class="cell-text" style="font-size: 45px; height: 35px; width: 35px; position: relative; top: -5px; left: -5px;" />
+                </engine:Button>
+                <engine:Button name="cell-8" class="grid-cell" style="width: 30%; height: 30%; margin: 1.5%;">
+                    <engine:Label name="cell-8-text" class="cell-text" style="font-size: 45px; height: 35px; width: 35px; position: relative; top: -5px; left: -5px;" />
+                </engine:Button>
+            </engine:VisualElement>
+        </engine:VisualElement>
+        <engine:VisualElement name="game-over-panel" class="game-over-panel" style="display: none; width: 120%; height: 120%;">
+            <engine:VisualElement name="game-over-content" class="game-over-content">
+                <engine:Label name="winner-text" text="Player X Wins!" class="winner-text" />
+                <engine:Button name="restart-button" text="Play Again" class="game-over-button restart-button" />
+                <engine:Button name="menu-button" text="Back to Menu" class="game-over-button menu-button" />
+            </engine:VisualElement>
+        </engine:VisualElement>
+        <engine:VisualElement name="header" class="header" style="position: relative; top: -70%; left: 0; height: 171px; width: 334px; scale: 3 2;">
+            <engine:Label name="status-text" text="Player X&apos;s Turn" class="status-text" />
+            <engine:VisualElement name="score-container" class="score-container">
+                <engine:VisualElement class="score-item player-x">
+                    <engine:Label text="X" class="score-label" />
+                    <engine:Label name="x-score" text="0" class="score-value" />
+                </engine:VisualElement>
+                <engine:VisualElement class="score-item player-o">
+                    <engine:Label text="O" class="score-label" />
+                    <engine:Label name="o-score" text="0" class="score-value" />
+                </engine:VisualElement>
+                <engine:VisualElement class="score-item draws">
+                    <engine:Label text="Draws" class="score-label" />
+                    <engine:Label name="draws-score" text="0" class="score-value" />
+                </engine:VisualElement>
+            </engine:VisualElement>
+        </engine:VisualElement>
+        <engine:Button name="back-button" text="←" class="back-button-game" style="position: absolute; top: 107px; left: 90px; scale: 3 3;" />
+    </engine:VisualElement>
+</engine:UXML>

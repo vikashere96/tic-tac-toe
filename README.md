@@ -170,20 +170,6 @@ This project is open source and available under the MIT License.
 - Unity UI Toolkit for modern UI
 - Free sound effects from various sources
 
-## 📸 Adding Screenshots
-
-To add screenshots to this README:
-
-1. Create a `Screenshots` folder in the root directory
-2. Take screenshots of:
-   - Main menu
-   - Mode selection
-   - Gameplay
-   - Settings panel
-   - Game over screen
-3. Save them as PNG files with descriptive names
-4. The README will automatically display them!
-
 ---
 
 Made with ❤️ using Unity
